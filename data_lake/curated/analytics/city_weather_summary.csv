@@ -1,0 +1,9 @@
+city,total_records,avg_temperature,min_temperature,max_temperature,avg_humidity,avg_wind_speed
+Bengaluru,664,28.94,15.02,41.95,56.59,20.95
+Chennai,599,28.73,15.05,41.99,56.21,19.42
+Hyderabad,609,28.63,15.01,41.98,57.73,19.11
+Mumbai,605,28.62,15.01,41.97,57.24,20.38
+Pune,593,28.41,15.04,41.91,57.39,19.95
+Ahmedabad,695,28.26,15.02,42.0,57.62,20.19
+Delhi,637,28.09,15.01,41.96,57.74,20.17
+Kolkata,598,27.9,15.13,41.95,58.37,19.44

@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-414.8075 -608 829.615 1232" width="829.615" height="1232" class="lini lini-scope-9b69b452">
+  <style>
+    .lini-scope-9b69b452, .lini-scope-9b69b452 text { font-family: "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .lini-scope-9b69b452 { font-size: 15px; font-weight: 500; color: black; }
+    .lini-scope-9b69b452 .lini-canvas { fill: white; }
+    .lini-scope-9b69b452 .lini-block { fill: none; stroke: none; stroke-width: 2; stroke-dasharray: none; }
+    .lini-scope-9b69b452 .lini-text { fill: currentColor; stroke: none; text-anchor: middle; }
+    .lini-scope-9b69b452 .lini-box { fill: white; stroke: #444; stroke-width: 2; }
+    .lini-scope-9b69b452 .lini-group { fill: rgba(0, 0, 0, 0.03); stroke: rgba(0, 0, 0, 0.4); stroke-width: 1; stroke-dasharray: 5,4; }
+    .lini-scope-9b69b452 .lini-link { fill: none; stroke: #444; stroke-width: 2; stroke-dasharray: none; }
+    .lini-scope-9b69b452 .lini-marker { fill: #444; stroke: none; }
+    .lini-scope-9b69b452 .lini-style-source { fill: #F8FAFC; stroke: #64748B; color: #0F172A; }
+    .lini-scope-9b69b452 .lini-style-source .lini-marker { fill: #64748B; }
+    .lini-scope-9b69b452 .lini-style-raw-head { fill: #FEF3C7; stroke: #D97706; color: #92400E; }
+    .lini-scope-9b69b452 .lini-style-raw-head .lini-marker { fill: #D97706; }
+    .lini-scope-9b69b452 .lini-style-raw-node { fill: #FFFBEB; stroke: #F59E0B; color: #78350F; }
+    .lini-scope-9b69b452 .lini-style-raw-node .lini-marker { fill: #F59E0B; }
+    .lini-scope-9b69b452 .lini-style-proc-head { fill: #DBEAFE; stroke: #2563EB; color: #1E40AF; }
+    .lini-scope-9b69b452 .lini-style-proc-head .lini-marker { fill: #2563EB; }
+    .lini-scope-9b69b452 .lini-style-proc-node { fill: #EFF6FF; stroke: #3B82F6; color: #1E3A8A; }
+    .lini-scope-9b69b452 .lini-style-proc-node .lini-marker { fill: #3B82F6; }
+    .lini-scope-9b69b452 .lini-style-etl-sub { fill: #EFF6FF; stroke: #60A5FA; color: #1D4ED8; }
+    .lini-scope-9b69b452 .lini-style-etl-sub .lini-marker { fill: #60A5FA; }
+    .lini-scope-9b69b452 .lini-style-cur-head { fill: #D1FAE5; stroke: #059669; color: #065F46; }
+    .lini-scope-9b69b452 .lini-style-cur-head .lini-marker { fill: #059669; }
+    .lini-scope-9b69b452 .lini-style-cur-node { fill: #ECFDF5; stroke: #10B981; color: #064E3B; }
+    .lini-scope-9b69b452 .lini-style-cur-node .lini-marker { fill: #10B981; }
+    .lini-scope-9b69b452 .lini-style-cur-sub { fill: #ECFDF5; stroke: #34D399; color: #047857; }
+    .lini-scope-9b69b452 .lini-style-cur-sub .lini-marker { fill: #34D399; }
+    .lini-scope-9b69b452 .lini-style-out-node { fill: #EEF2FF; stroke: #6366F1; color: #312E81; }
+    .lini-scope-9b69b452 .lini-style-out-node .lini-marker { fill: #6366F1; }
+  </style>
+  <defs/>
+  <rect class="lini-canvas" x="-414.8075" y="-608" width="829.615" height="1232"/>
+  <g class="lini-scene">
+    <g class="lini-node lini-box lini-block lini-style-source" data-id="api" transform="translate(0,-559.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">Weather Source / API</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-raw-head" data-id="raw" transform="translate(0,-476.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">RAW LAYER</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-raw-node" data-id="json" transform="translate(0,-393.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">Original JSON</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-raw-node" data-id="preserve" transform="translate(0,-310.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">Preserve Source Data</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-proc-node" data-id="etl" transform="translate(0,-227.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">ETL / Processing</text>
+    </g>
+    <g class="lini-node lini-group lini-block lini-style-row" transform="translate(0,-124)">
+      <rect x="-362.3075" y="-48.5" width="724.615" height="97" rx="8" ry="8"/>
+      <g class="lini-node lini-box lini-block lini-style-etl-sub" data-id="val" transform="translate(-263.8075,0)">
+        <rect x="-77.5" y="-27.5" width="155" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Validation</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-etl-sub" data-id="clean" transform="translate(-88.8075,0)">
+        <rect x="-77.5" y="-27.5" width="155" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Cleaning</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-etl-sub" data-id="conv" transform="translate(87.5,0)">
+        <rect x="-78.8075" y="-27.5" width="157.615" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Type Conversion</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-etl-sub" data-id="dedup" transform="translate(263.8075,0)">
+        <rect x="-77.5" y="-27.5" width="155" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Deduplication</text>
+      </g>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-proc-head" data-id="proc" transform="translate(0,-20.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">PROCESSED LAYER</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-proc-node" data-id="parquet1" transform="translate(0,62.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">Parquet</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-proc-node" data-id="part" transform="translate(0,145.5)">
+      <rect x="-115.2725" y="-27.5" width="230.545" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">Partitioned by Year / Month</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-cur-head" data-id="curated" transform="translate(0,228.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">CURATED LAYER</text>
+    </g>
+    <g class="lini-node lini-box lini-block lini-style-cur-node" data-id="analytics" transform="translate(0,311.5)">
+      <rect x="-110" y="-27.5" width="220" height="55" rx="8" ry="8"/>
+      <text class="lini-text" x="0" y="0" dy="0.358em">City Weather Analytics</text>
+    </g>
+    <g class="lini-node lini-group lini-block lini-style-row" transform="translate(0,415)">
+      <rect x="-186" y="-48.5" width="372" height="97" rx="8" ry="8"/>
+      <g class="lini-node lini-box lini-block lini-style-cur-sub" data-id="csv" transform="translate(-87.5,0)">
+        <rect x="-77.5" y="-27.5" width="155" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">CSV</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-cur-sub" data-id="parquet2" transform="translate(87.5,0)">
+        <rect x="-77.5" y="-27.5" width="155" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Parquet</text>
+      </g>
+    </g>
+    <g class="lini-node lini-group lini-block lini-style-row" transform="translate(0,539)">
+      <rect x="-352.4025" y="-48.5" width="704.805" height="97" rx="8" ry="8"/>
+      <g class="lini-node lini-box lini-block lini-style-out-node" data-id="bi" transform="translate(-238.9025,0)">
+        <rect x="-92.5" y="-27.5" width="185" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Dashboard / BI</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-out-node" data-id="analysts" transform="translate(-33.9025,0)">
+        <rect x="-92.5" y="-27.5" width="185" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">Data Analysts</text>
+      </g>
+      <g class="lini-node lini-box lini-block lini-style-out-node" data-id="ml" transform="translate(205,0)">
+        <rect x="-126.4025" y="-27.5" width="252.805" height="55" rx="8" ry="8"/>
+        <text class="lini-text" x="0" y="0" dy="0.358em">ML / Downstream Applications</text>
+      </g>
+    </g>
+  </g>
+  <g class="lini-links">
+    <g class="lini-link" data-from="api" data-to="raw">
+      <path d="M 111 -559.5 L 111 -559.5 A 16 16 0 0 1 127 -543.5 L 127 -497 A 12.5 12.5 0 0 1 114.5 -484.5 L 114.5 -484.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,-484.5 119.5,-489 119.5,-480"/>
+    </g>
+    <g class="lini-link" data-from="raw" data-to="json">
+      <path d="M 111 -468.5 L 111 -468.5 A 16 16 0 0 1 127 -452.5 L 127 -414 A 12.5 12.5 0 0 1 114.5 -401.5 L 114.5 -401.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,-401.5 119.5,-406 119.5,-397"/>
+    </g>
+    <g class="lini-link" data-from="json" data-to="preserve">
+      <path d="M 111 -385.5 L 111 -385.5 A 16 16 0 0 1 127 -369.5 L 127 -331 A 12.5 12.5 0 0 1 114.5 -318.5 L 114.5 -318.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,-318.5 119.5,-323 119.5,-314"/>
+    </g>
+    <g class="lini-link" data-from="preserve" data-to="etl">
+      <path d="M 111 -302.5 L 111 -302.5 A 16 16 0 0 1 127 -286.5 L 127 -252.5 A 12.5 12.5 0 0 1 114.5 -240 L 114.5 -240"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,-240 119.5,-244.5 119.5,-235.5"/>
+    </g>
+    <g class="lini-link" data-from="etl" data-to="val">
+      <path d="M -111 -227.5 L -247.8075 -227.5 A 16 16 0 0 0 -263.8075 -211.5 L -263.8075 -156"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-263.8075,-152 -268.3075,-161 -259.3075,-161"/>
+    </g>
+    <g class="lini-link" data-from="etl" data-to="clean">
+      <path d="M 111 -231.6667 L 366.6408 -231.6667 A 28.1667 28.1667 0 0 1 394.8075 -203.5 L 394.8075 -144.5 A 28.5 28.5 0 0 1 366.3075 -116 L 366.3075 -116"/>
+      <polygon class="lini-marker lini-marker-arrow" points="362.3075,-116 371.3075,-120.5 371.3075,-111.5"/>
+    </g>
+    <g class="lini-link" data-from="etl" data-to="conv">
+      <path d="M 111 -223.3333 L 362.8075 -223.3333 A 16 16 0 0 1 378.8075 -207.3333 L 378.8075 -144.5 A 12.5 12.5 0 0 1 366.3075 -132 L 366.3075 -132"/>
+      <polygon class="lini-marker lini-marker-arrow" points="362.3075,-132 371.3075,-136.5 371.3075,-127.5"/>
+    </g>
+    <g class="lini-link" data-from="etl" data-to="dedup">
+      <path d="M 111 -215 L 247.8075 -215 A 16 16 0 0 1 263.8075 -199 L 263.8075 -156"/>
+      <polygon class="lini-marker lini-marker-arrow" points="263.8075,-152 259.3075,-161 268.3075,-161"/>
+    </g>
+    <g class="lini-link" data-from="val" data-to="proc">
+      <path d="M -263.8075 -95.5 L -263.8075 -49 A 16 16 0 0 0 -247.8075 -33 L -114.5 -33"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-110.5,-33 -119.5,-28.5 -119.5,-37.5"/>
+    </g>
+    <g class="lini-link" data-from="clean" data-to="proc">
+      <path d="M -362.8075 -116 L -362.8075 -116 A 16 16 0 0 0 -378.8075 -100 L -378.8075 -36.5 A 16 16 0 0 0 -362.8075 -20.5 L -114.5 -20.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-110.5,-20.5 -119.5,-16 -119.5,-25"/>
+    </g>
+    <g class="lini-link" data-from="conv" data-to="proc">
+      <path d="M -362.8075 -132 L -362.8075 -132 A 32 32 0 0 0 -394.8075 -100 L -394.8075 -38.25 A 30.25 30.25 0 0 0 -364.5575 -8 L -114.5 -8"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-110.5,-8 -119.5,-3.5 -119.5,-12.5"/>
+    </g>
+    <g class="lini-link" data-from="dedup" data-to="proc">
+      <path d="M 263.8075 -95.5 L 263.8075 -44.5 A 16 16 0 0 1 247.8075 -28.5 L 114.5 -28.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,-28.5 119.5,-33 119.5,-24"/>
+    </g>
+    <g class="lini-link" data-from="proc" data-to="parquet1">
+      <path d="M 111 -12.5 L 111 -12.5 A 16 16 0 0 1 127 3.5 L 127 42 A 12.5 12.5 0 0 1 114.5 54.5 L 114.5 54.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,54.5 119.5,50 119.5,59"/>
+    </g>
+    <g class="lini-link" data-from="parquet1" data-to="part">
+      <path d="M 111 70.5 L 116.2725 70.5 A 16 16 0 0 1 132.2725 86.5 L 132.2725 125 A 12.5 12.5 0 0 1 119.7725 137.5 L 119.7725 137.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="115.7725,137.5 124.7725,133 124.7725,142"/>
+    </g>
+    <g class="lini-link" data-from="part" data-to="curated">
+      <path d="M 116.2725 153.5 L 116.2725 153.5 A 16 16 0 0 1 132.2725 169.5 L 132.2725 212.5 A 16 16 0 0 1 116.2725 228.5 L 114.5 228.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="110.5,228.5 119.5,224 119.5,233"/>
+    </g>
+    <g class="lini-link" data-from="curated" data-to="analytics">
+      <path d="M -111 228.5 L -111 228.5 A 16 16 0 0 0 -127 244.5 L -127 291 A 12.5 12.5 0 0 0 -114.5 303.5 L -114.5 303.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-110.5,303.5 -119.5,308 -119.5,299"/>
+    </g>
+    <g class="lini-link" data-from="analytics" data-to="csv">
+      <path d="M -111 319.5 L -186.5 319.5 A 16 16 0 0 0 -202.5 335.5 L -202.5 391 A 16 16 0 0 0 -186.5 407 L -169.5 407"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-165.5,407 -174.5,411.5 -174.5,402.5"/>
+    </g>
+    <g class="lini-link" data-from="analytics" data-to="parquet2">
+      <path d="M 111 311.5 L 186.5 311.5 A 16 16 0 0 1 202.5 327.5 L 202.5 386.5 A 16 16 0 0 1 186.5 402.5 L 169.5 402.5"/>
+      <polygon class="lini-marker lini-marker-arrow" points="165.5,402.5 174.5,398 174.5,407"/>
+    </g>
+    <g class="lini-link" data-from="csv" data-to="bi">
+      <path d="M -166 423 L -222.9025 423 A 16 16 0 0 0 -238.9025 439 L -238.9025 507"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-238.9025,511 -243.4025,502 -234.4025,502"/>
+    </g>
+    <g class="lini-link" data-from="parquet2" data-to="analysts">
+      <path d="M 166 415 L 352.9025 415 A 16 16 0 0 1 368.9025 431 L 368.9025 588 A 16 16 0 0 1 352.9025 604 L -17.9025 604 A 16 16 0 0 1 -33.9025 588 L -33.9025 571"/>
+      <polygon class="lini-marker lini-marker-arrow" points="-33.9025,567 -29.4025,576 -38.4025,576"/>
+    </g>
+    <g class="lini-link" data-from="parquet2" data-to="ml">
+      <path d="M 166 427.5 L 189 427.5 A 16 16 0 0 1 205 443.5 L 205 507"/>
+      <polygon class="lini-marker lini-marker-arrow" points="205,511 200.5,502 209.5,502"/>
+    </g>
+  </g>
+</svg>
